@@ -1,0 +1,30 @@
+{
+  "challenge": "StrongBSD",
+  "theorem": "OAI.NumberTheory.EllipticCurve.BSD.strong_bsd",
+  "solution_module": "OAI.NumberTheory.EllipticCurve.BSD.MinimalEquation",
+  "step": "4A",
+  "comparator": "PASS",
+  "kernel": "Lean default",
+  "nanoda": false,
+  "exit_code": 0,
+  "started": "2026-12-29T08:23:53-05:00",
+  "finished": "2026-12-29T13:36:15-05:00",
+  "lake_jobs": 24446,
+  "wall_seconds": 18742.681,
+  "comparator_last_sample_cpu_seconds": 16881,
+  "comparator_last_sample_elapsed_seconds": 18685,
+  "samples": 309,
+  "peak_vmhwm_kib": 59344668,
+  "highest_vmhwm_first_sampled": "2026-12-29T12:19:24-05:00",
+  "max_rss_sample_kib": 59344668,
+  "max_swap_sample_kib": 0,
+  "original_log_sha256": "1b257a9c0554dbb0304d841f9ea6cb85582b9d9a2007ba568fe2a89d44c48771",
+  "original_csv_sha256": "0a0f5ce7aae26bba0ea12f9a836895ba61f896725d75584ce1989bf88f2259d3",
+  "config_sha256": "537237b0ac5301dab497b311915080b1bfc6efadbdda23c72e4a6e51c1f664f5",
+  "source_diff_sha256": "31fba8c99d5749f62e2b0c6531dd049dafb4676b96023396e6eea0a89912c915",
+  "tools_sha256": {
+    "comparator": "afa65e57a1770f5961efe7681626a9a1cd99705262421658abd30b705f66e4a2",
+    "landrun": "ffefbaf3194ee98d684a361221fb63cfad3745cc2d77abc3214dfcdd4966b850",
+    "lean4export": "8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1"
+  }
+}

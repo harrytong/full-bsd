@@ -1,0 +1,30 @@
+{
+  "challenge": "NumberFieldBSD",
+  "theorem": "OAI.AlgebraicGeometry.AbelianVariety.birchSwinnertonDyer",
+  "solution_module": "OAI.AlgebraicGeometry.AbelianVariety.BirchSwinnertonDyer",
+  "step": "3",
+  "comparator": "PASS",
+  "kernel": "Lean default",
+  "nanoda": false,
+  "exit_code": 0,
+  "started": "2026-12-29T02:52:15-05:00",
+  "finished": "2026-12-29T08:10:51-05:00",
+  "lake_jobs": 21781,
+  "wall_seconds": 19115.928,
+  "comparator_last_sample_cpu_seconds": 13581,
+  "comparator_last_sample_elapsed_seconds": 19050,
+  "samples": 235,
+  "peak_vmhwm_kib": 29252864,
+  "highest_vmhwm_first_sampled": "2026-12-29T04:30:06-05:00",
+  "max_rss_sample_kib": 27394564,
+  "max_swap_sample_kib": 0,
+  "original_log_sha256": "8f8904db3c85457eb571484e87d7ff7ad01fc8b5679639f51d26f9ee476c7d43",
+  "original_csv_sha256": "4fa9f326bab0ca070f6430cdedf72fc1f8465465a3f8a2914f239f39d47f3378",
+  "config_sha256": "44c7c437901ded95e6c7ca735af0b923b77404e8bca8f142fbed0bf61b68a2c7",
+  "source_diff_sha256": "31fba8c99d5749f62e2b0c6531dd049dafb4676b96023396e6eea0a89912c915",
+  "tools_sha256": {
+    "comparator": "afa65e57a1770f5961efe7681626a9a1cd99705262421658abd30b705f66e4a2",
+    "landrun": "ffefbaf3194ee98d684a361221fb63cfad3745cc2d77abc3214dfcdd4966b850",
+    "lean4export": "8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1"
+  }
+}
